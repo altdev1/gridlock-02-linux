@@ -1,4 +1,4 @@
-# GRIDLOCK '02
+# GRIDLOCK '02 (Linux)
 
 New York City, fall 2002. Skate through Hell’s Kitchen, take a cab through Midtown, or cross the bridge into New Jersey. There are twelve jobs to play through and a whole city to explore between them.
 
