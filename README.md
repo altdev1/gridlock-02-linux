@@ -7,7 +7,7 @@ New York City, fall 2002. Skate through Hell’s Kitchen, take a cab through Mid
   <a href="midtown.jpg"><img src="midtown.jpg" width="49%" alt="Driving a yellow cab through Midtown at dusk"></a>
 </p>
 
-This is a Linux-ported fork of the game from Bijan Bowen’s Claude Opus 5.6 test. The entire game lives in a single C++ file: [`gridlock_linux.cpp`](gridlock_linux.cpp) for Linux, or [`gridlock_macos(original).cpp`](gridlock_macos%20(original).cpp) for macOS. It generates the streets, vehicles, people, sound effects and music at startup.
+This is a Linux-ported fork of the game from Bijan Bowen’s Claude Opus 5.6 test. The entire game lives in a single C++ file: [`gridlock_linux.cpp`](gridlock_linux.cpp) for Linux, or [`gridlock_macos(original).cpp`](gridlock_macos(original).cpp) for macOS. It generates the streets, vehicles, people, sound effects and music at startup.
 
 ## Run it on Linux
 
