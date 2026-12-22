@@ -33,7 +33,7 @@ You’ll need Apple’s Command Line Tools. If you don’t have them, run `xcode
 Choose **Code → Download ZIP**, unzip the folder, then open Terminal in the folder containing `gridlock_macos (original).cpp` and run
 
 ```sh
-clang++ -std=c++17 -O2 "gridlock_macos (original).cpp" -o gridlock \
+clang++ -std=c++17 -O2 "gridlock_macos(original).cpp" -o gridlock \
   -framework Cocoa -framework OpenGL -framework CoreText \
   -framework CoreGraphics -framework AudioToolbox
 ./gridlock
